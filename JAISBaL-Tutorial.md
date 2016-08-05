@@ -67,3 +67,8 @@ sn}
 will load a string, print it, load a number, and print it. Furthermore, the caller of the function must have the top value of the stack as a number, and the second value of the stack a string.
 
 The main function operates slightly differently. Instead of storing arguments in local variables, it instead pushes them to the stack, in reverse order. This means that its first argument will be on the top of the stack, the second argument the second value on the stack, so on and so forth.
+
+Furthermore, there is one more special function. The "prep" function. The prep function is defined as a normal function, with the name "prep" and it may not have arguments. The prep function is directly after a program has been parsed, and is usually used to execute "import" and "importutf" statements.
+
+##Examples
+The most fleshed out example program currently written in JAISBaL is a [brainf**k](https://esolangs.org/wiki/Brainfuck) interpreter. The interpreter is available [here](https://github.com/SocraticPhoenix/JAISBaL/tree/master/src/examples/brainfk).
