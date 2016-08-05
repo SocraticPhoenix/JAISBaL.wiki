@@ -37,7 +37,7 @@ Of course, conventional functions will likely have names more than one character
 hello:
     printterm hello world}
 ```
-This is were the similarities between snippets and functions end. Functions can accept parameters, whereas snippets cannot. Function arguments are defined directly after a functions name, and are terminated with a '}.' It should be noted that the terminating '}' can be excluded if the next character is not a type. A function accepting a single argument, and printing it, named "print" would be defined like so:
+This is where the similarities between snippets and functions end. Functions can accept parameters, whereas snippets cannot. Function arguments are defined directly after a functions name, and are terminated with a '}.' It should be noted that the terminating '}' can be excluded if the next character is not a type. A function accepting a single argument, and printing it, named "print" would be defined like so:
 ```
 print:
 ?}
