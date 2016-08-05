@@ -1,4 +1,4 @@
-#JAISBaL Wiki
+##JAISBaL Wiki
 - [JAISBaL Tutorial](https://github.com/SocraticPhoenix/JAISBaL/wiki/JAISBaL-Tutorial)
 - [JAISBaL Instructions Reference](https://github.com/SocraticPhoenix/JAISBaL/blob/master/INSTRUCTIONS.md)
 - [JAISBaL Environment](https://github.com/SocraticPhoenix/JAISBaL/wiki/JAISBaL-Environment)
