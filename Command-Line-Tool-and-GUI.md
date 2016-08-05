@@ -12,7 +12,7 @@ Arguments for the JAISBaL command line tool are entered in key-value pairs, such
 |exec-time| integer | defines the maximum runtime, in milliseconds, of the program for action=exec| true (infinite assumed |
 |input[x] | A comma separated list of input| defines the input for the program for action=exec. There can be up to [exec-number] of these arguments, each one specifying the arguments for its given run. Indices start at 0, so input0 defines input for the first run | true |
 |action | exec, minify, explain, encode| defines the action the tool should take| false |
-|security  |  integer | defines the security level of the current program (see "environment" below) | false (100 assumed) |
+|security  |  integer | defines the security level of the current program (see [environment](https://github.com/SocraticPhoenix/JAISBaL/wiki/Environment)) | false (100 assumed) |
 ###Actions
 - exec : executes the program exec-number times, and exits after exec-time milliseconds have passed, or execution is finished
 - minify : minifies the given program, and either outputs it to the screen (mode=input) or writes it to the file (mode=file)
